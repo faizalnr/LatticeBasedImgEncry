@@ -1,0 +1,9 @@
+numpy
+pillow
+matplotlib
+pandas
+scipy
+cryptography
+numba        # optional but strongly recommended (chaotic baseline is ~100x faster)
+kyber-py     # optional: ML-KEM-512/768/1024 comparison rows
+dilithium-py # optional: ML-DSA-44/65 comparison rows
